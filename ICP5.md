@@ -16,3 +16,8 @@ A large swath of the code was provided. The portions I actually changed are as f
 
 All in all this was not too challenging of a lab. My knowledge of interacting with Google's map fragments increased due to this lab. I did not learn much else.
 
+Here's the video link:
+https://youtu.be/BscYUVTbBBI
+
+Here's the code link:
+https://github.com/spexican924/CS5551_team13student14_icp/tree/master/ICP5
